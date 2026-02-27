@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 HELLO WORLD
 
-<!--
-**Cbastian99/Cbastian99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I'm **Sebastian Suarez**, a software development student 
 
-Here are some ideas to get you started:
+📝 I currently run a business with my father while studying trading and learning Python and English.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠📊 I'm passionate about trading and software development because they are skills you build for life — and you can practice them from anywhere in the world 🌍
+
+🖥️ In my free time, I enjoy playing on PC. I like **League of Legends** and **Call of Duty: Warzone** 🎮
+
+----------
+
+## 🚀 Languages & Skills
+
+-   Python (in training)
+    
+-   English (in progress)
